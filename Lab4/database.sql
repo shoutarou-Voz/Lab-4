@@ -1,0 +1,19 @@
+CREATE DATABASE Lab4DB;
+GO
+USE Lab4DB;
+GO
+
+CREATE TABLE users (
+    id INT IDENTITY(1,1) PRIMARY KEY,
+    full_name NVARCHAR(100) NOT NULL,
+    email NVARCHAR(100) NOT NULL UNIQUE,
+    gender NVARCHAR(20) NOT NULL,
+    major NVARCHAR(100) NOT NULL,
+    age INT NULL
+);
+
+CREATE TABLE employees (
+    emp_code VARCHAR(20) PRIMARY KEY,
+    full_name NVARCHAR(100) NOT NULL,
+    email NVARCHAR(100) NOT NULL
+);
